@@ -2,6 +2,9 @@
   "name": "roommate",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": ">=22.22.2"
+  },
   "dependencies": {
     "axios": "^0.18.0",
     "react": "^16.2.0",
