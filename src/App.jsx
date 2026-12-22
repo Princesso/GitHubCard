@@ -1,9 +1,9 @@
 import React from 'react';
 import './App.css';
-import HelloWord from './HelloWorld.js';
+import HelloWord from './HelloWorld.jsx';
 import RoomMateList from './RoomMateList';
-import GitCardList from './GitCard.js';
-import GitForm from './GitForm.js';
+import GitCardList from './GitCard.jsx';
+import GitForm from './GitForm.jsx';
 
 
 
